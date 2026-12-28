@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "noEmit": true,
+    "strict": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "rewriteRelativeImportExtensions": true,
+    "skipLibCheck": true
+  },
+  "include": [
+    "src",
+    "test",
+    "before-vs-after/after",
+    "before-vs-after/verify-failures.ts"
+  ],
+  "exclude": [
+    "before-vs-after/before"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "zero-build-ts-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zero-build, zero-runtime-dependency HTTP micro-API running natively in Node.js via type stripping and erasableSyntaxOnly.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node src/main.ts",
+    "dev": "node --watch src/main.ts",
+    "test": "node --test test/*.test.ts",
+    "verify:before": "node before-vs-after/verify-failures.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.8.0"
+  }
+}
